@@ -160,7 +160,7 @@ Strong correlations among deposit-related accounts indicate opportunities for cr
 ### Clone Repository
 
 ```bash
-git clone [(https://github.com/ashish6644/bank-customer-segmentation)]
+git clone https://github.com/ashish6644/bank-customer-segmentation
 ```
 
 ### Install Dependencies
